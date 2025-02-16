@@ -8,7 +8,7 @@
     <link href="/2025/02/16/2025-02-16-Memo/"/>
     <url>/2025/02/16/2025-02-16-Memo/</url>
     
-    <content type="html"><![CDATA[<p>Under construction..</p>]]></content>
+    <content type="html"><![CDATA[<p><img src="/img/banner.png" alt="Banner Image"></p><h2 id="Climate"><a href="#Climate" class="headerlink" title="Climate"></a>Climate</h2><p>I thought January was already the coldest, but February easily beats that record. As a Texan and a Southern dweller my entire life, I am still wrapping my head around the seasons thing. But I will get to it.</p><p>It’s my nineteenth year alive. The past eighteen years have been really lengthy, but now condense into memory snapchots of me, sealed at the top of the shelf, only to be opened once in a year or so. </p><p>I felt like it was a waste of time - the amount of effort and dedication we spent in one stage of life - quickly drained and vanished in one or two months after it ended. It’s like trying to study for a test, and you studied for two years, and the test finished so all your knowledge gained in four years just went to oblivion.</p><p>Still I was able to make something out of it. “The real treasure was the friends we made along the way.” or some other cliché that seems fitting here. My high school friends all went to Cambridge and Oxford, and some to CMU. Meanwhile I am stuck in a middle of a cornfield and a soybean field, with a three hour bus ride to Chicago and village roads covered in grey mud and crunchy ice blocks.</p><p>I am not really complaining, but it took me a while to settle in the freezing climate. </p>]]></content>
     
     
     <categories>
@@ -27,15 +27,15 @@
     <link href="/2025/02/15/2025-02-15-Intro/"/>
     <url>/2025/02/15/2025-02-15-Intro/</url>
     
-    <content type="html"><![CDATA[<p><img src="/img/banner.png" alt="Banner Image"><br>My old blog was written in WordPress and hosted on a Vultr server in Atlanta. Web access was always difficult, and WordPress was quite clunky. I tried my best to write some ML introduction articles, but none of them quite passed the tests of good writing. I felt embarrassed in my writing and could not show anyone my blog; then there was no point in writing anymore.<br>Eventually in 2022 I ended writing these articles, and along went my dead blog.</p><p>In the past years, I have messed around with quite a few web-based projects. I could bore you a bit with tech talk - at the moment it is safe to say I will stay away from them for a while.<br>Now I only had two websites going. This is my blog site and my professional profile for the industry and academia, though the memos only serve the purpose of jotting down memories. The other site sialia.tech, is my personal sandbox for experimenting, developing web apps and incorporating what I want to them. It has better flexibility but is not as robust as this site. It is also way more casual in this regard.</p><p>That’s enough geeky talk for you today. I will try to force myself to upload memos onto this site monthly or bi-weekly, depending on my well-being. </p>]]></content>
+    <content type="html"><![CDATA[<p>My old blog was written in WordPress and hosted on a Vultr server in Atlanta. Web access was always difficult, and WordPress was quite clunky. I tried my best to write some ML introduction articles, but none of them quite passed the tests of good writing. I felt embarrassed in my writing and could not show anyone my blog; then there was no point in writing anymore.<br>Eventually in 2022 I ended writing these articles, and along went my dead blog.</p><p>In the past years, I have messed around with quite a few web-based projects. I could bore you a bit with tech talk - at the moment it is safe to say I will stay away from them for a while.<br>Now I only had two websites going. This is my blog site and my professional profile for the industry and academia, though the memos only serve the purpose of jotting down memories. The other site sialia.tech, is my personal sandbox for experimenting, developing web apps and incorporating what I want to them. It has better flexibility but is not as robust as this site. It is also way more casual in this regard.</p><p>That’s enough geeky talk for you today. I will try to force myself to upload memos onto this site monthly or bi-weekly, depending on my well-being.</p>]]></content>
     
     
-    <categories>
+    
+    <tags>
       
-      <category>Web</category>
+      <tag>Web</tag>
       
-    </categories>
-    
+    </tags>
     
   </entry>
   

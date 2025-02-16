@@ -1,0 +1,21 @@
+/* Global Font Settings */
+body {
+    font-size: 20px; /* Adjust as needed */
+    font-weight: 500; /* Normal weight (adjust as needed: 100 - 900) */
+}
+
+/* Customize Post Content */
+.post-content {
+    font-size: 20px;
+    font-weight: 500;
+}
+
+/* Customize Headings */
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 700; /* Bold headings */
+}
+
+#navbar, .sidebar {
+    font-size: 16px;
+    font-weight: 600;
+}
