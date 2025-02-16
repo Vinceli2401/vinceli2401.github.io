@@ -11,6 +11,12 @@
     <content type="html"><![CDATA[<p>Under construction..</p>]]></content>
     
     
+    <categories>
+      
+      <category>Memo</category>
+      
+    </categories>
+    
     
   </entry>
   
@@ -21,8 +27,14 @@
     <link href="/2025/02/15/2025-02-15-Intro/"/>
     <url>/2025/02/15/2025-02-15-Intro/</url>
     
-    <content type="html"><![CDATA[<p><img src="/./img/banner.png" alt="Alt text"><br>My old blog was written in Wordpress. At that time it was on a Vultr server in Atlanta. Web access was always difficult, and wordpress quite clunky. I tried my best to write some ML introduction articles, but none of them quite passed the tests of good writing.<br>Eventually in 2022 I ended writing these articles, and along went my dead blog.</p><p>In the past years I have messed around with quite a few web based projects. I could bore you a bit with tech talk - at the moment it is safe to say I will stay away from them for a while. Now I only had two websites going. This is my blog site and my professional profile for the industry and academia, though the memos only serve the purpose for jotting down memories. THe other site sialia.tech, is my personal sandbox for experimenting, developing web apps and incorporating what I want to them. It has better flexibility but not as robust as this site. It is also way more casual in this regard.</p><p>That’s enough tedious introduction for you today. I will try to force myself to upload onto this site monthly or bi-weekly, depending on my personal well-being. </p>]]></content>
+    <content type="html"><![CDATA[<p><img src="/img/banner.png" alt="Alt text"><br>My old blog was written in WordPress and hosted on a Vultr server in Atlanta. Web access was always difficult, and WordPress was quite clunky. I tried my best to write some ML introduction articles, but none of them quite passed the tests of good writing. I felt embarrassed in my writing and could not show anyone my blog; then there was no point in writing anymore.<br>Eventually in 2022 I ended writing these articles, and along went my dead blog.</p><p>In the past years, I have messed around with quite a few web-based projects. I could bore you a bit with tech talk - at the moment it is safe to say I will stay away from them for a while.<br>Now I only had two websites going. This is my blog site and my professional profile for the industry and academia, though the memos only serve the purpose of jotting down memories. The other site sialia.tech, is my personal sandbox for experimenting, developing web apps and incorporating what I want to them. It has better flexibility but is not as robust as this site. It is also way more casual in this regard.</p><p>That’s enough geeky talk for you today. I will try to force myself to upload memos onto this site monthly or bi-weekly, depending on my well-being. </p>]]></content>
     
+    
+    <categories>
+      
+      <category>Web</category>
+      
+    </categories>
     
     
   </entry>
