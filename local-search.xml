@@ -18,10 +18,10 @@
   
   <entry>
     <title>2025 Feb Memo | hexo init</title>
-    <link href="/2025/02/15/My-New-Post/"/>
-    <url>/2025/02/15/My-New-Post/</url>
+    <link href="/2025/02/15/2025-02-15-Memo/"/>
+    <url>/2025/02/15/2025-02-15-Memo/</url>
     
-    <content type="html"><![CDATA[<p>Your content goes here!</p>]]></content>
+    <content type="html"><![CDATA[<p><img src="/./banner.heic" alt="Alt text"><br>My old blog was written in Wordpress. At that time it was on a Vultr server in Atlanta. Web access was always difficult, and<br>wordpress quite clunky. I tried my best to write some ML introduction articles, but none of them quite passed the tests of good writing.<br>Eventually in 2022 I ended writing these articles, and along went my dead blog.</p><p>In the past years I have messed around with quite a few web based projects. I could bore you a bit with tech talk - at the moment it is safe<br>to say I will stay away from them for a while. Now I only had two websites going. This is my blog site and my professional profile shown to<br>the industry and academia, though these memos only serve a good purpose for jotting down memories. THe other site sialia.tech, is my personal<br>sandbox for experimenting, developing web apps and incorporating what I want to them. It has better flexibility but not as robust as this site. It is also way more casual in this regard.</p><p>That’s enough tedious introduction for you today. I will try to force myself to upload onto this site monthly or bi-weekly, depending on my personal well-being. </p>]]></content>
     
     
     
