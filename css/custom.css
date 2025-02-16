@@ -1,5 +1,6 @@
 /* Global Font Settings */
 html, body, .markdown-body {
+    font-family: 'Ubuntu', sans-serif !important;
     font-size: 20px !important;
     font-weight: 500 !important;
 }
@@ -12,6 +13,7 @@ html, body, .markdown-body {
 
 /* Customize Headings */
 h1, h2, h3, h4, h5, h6 {
+    font-family: 'Ubuntu', sans-serif !important;
     font-weight: 700 !important;
 }
 
