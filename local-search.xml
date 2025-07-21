@@ -23,6 +23,25 @@
   
   
   <entry>
+    <title>2025 July Tech | 與蘋果鬥智鬥勇</title>
+    <link href="/2025/07/13/2025-07-19-Memo/"/>
+    <url>/2025/07/13/2025-07-19-Memo/</url>
+    
+    <content type="html"><![CDATA[<h2 id="每日一蘋果"><a href="#每日一蘋果" class="headerlink" title="每日一蘋果"></a>每日一蘋果</h2><p>我的丐版 Macbook 已經用了整整四年了。雖然比不上我身邊其他的電子設備，但姑且也是積累了一些心得。最近老是在 macOS 中遇到奇奇怪怪的小問題，特此記錄一下。</p><h2 id="Apple-Music-iTunes"><a href="#Apple-Music-iTunes" class="headerlink" title="Apple Music &amp; iTunes"></a>Apple Music &amp; iTunes</h2><!--我平常一般用 Youtube Music 聽歌。這樣做的好處是 1.可以自己上傳歌曲 2.奇奇怪怪的 Youtube 視頻也可以下載下來聽。對比國內的網易雲來說，壞處是丟掉了一些統計數據，而且有一些小眾的 ACG 原聲帶沒有上傳到 Youtube 去；例如寶可夢 NDS-3DS 時期的原聲帶，就只有 iTunes 上面全一點。那麼就只能用 Apple Music 了。--><p>非訂閱制的 Apple Music 只可以單向傳輸歌單（從 macOS 的 Finder 同步至 iPhone）。這樣需要用 USB 線。且如果你在手機上更新歌單，你也完全不能同步到電腦（或許可以導出歌單再傳過去，但涉及到文件非 UI 就已經很麻煩了）<br>另外非訂閱制的 Apple Music 似乎沒有單獨 Favorites 的歌單。我覺得從 iTunes 購買歌曲以後也應該有這種東西才對，不過也是兩個不同的東西。<br>總之我還是訂閱了 Apple Music。昨天的時候，我嘗試在 mac 上下載之前購買的寶可夢專輯。結果我發現專輯上所有的歌都灰色了，不僅無法下載也無法收聽，可 iPhone 端一切正常。<br>我首先嘗試了登入登出，清除緩存，重啟電腦，於事無補。然後我去聯繫了 Apple Support。雖然軟件一堆問題，他們的 Support 倒是一直都很快。三個專員過後，他們讓我一個個從 iTunes 下載原聲帶。下載的速度猶如十一假期的虎門大橋那麼水洩不通。<br>我想起來了我還是半個計算機學生，要自己 debug 才可以。首先我從 Media &amp; Purchases 登出，去了 Library&#x2F;Cache 的文件夾刪除了跟 Apple.com.music 有關的東西。我再去 Library&#x2F;Preferences,Saved Application State（記不起路徑了），還有 Music 下載的文件夾刪除了所有數據（和隱藏的文件夾）。<br>我從兩個平台登出了 Apple Music。先從手機登入，然後再從 mac 登入。我看見 mac 彈出了第一次進入的窗口，並在登入以後顯示 Fetching Data 之類的提示。這一次一半的專輯恢復了。我重新登錄了一次，所有的專輯都恢復了。</p><h2 id=""><a href="#" class="headerlink" title=""></a></h2>]]></content>
+    
+    
+    <categories>
+      
+      <category>Tech</category>
+      
+    </categories>
+    
+    
+  </entry>
+  
+  
+  
+  <entry>
     <title>2025 June-Mid Memo | 自給自足的烏托邦</title>
     <link href="/2025/06/19/2025-06-19-Memo/"/>
     <url>/2025/06/19/2025-06-19-Memo/</url>
