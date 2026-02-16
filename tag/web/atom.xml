@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <id>https://vinceli2401.github.io</id>
+    <title>Vince&#39;s Blog • Posts by &#34;web&#34; tag</title>
+    <link href="https://vinceli2401.github.io" />
+    <updated>2025-02-16T04:00:00.000Z</updated>
+    <category term="Web" />
+    <entry>
+        <id>https://vinceli2401.github.io/2025/02/15/2025-02-15-Intro/</id>
+        <title>2025-02 | Blog Introduction</title>
+        <link rel="alternate" href="https://vinceli2401.github.io/2025/02/15/2025-02-15-Intro/"/>
+        <content type="html">&lt;p&gt;曾經有人跟我講開一個部落格是一個好主意。我以前的部落格是用 WordPress 架構的，放在 Atlanta 的 Vultr 伺服器上。網路連線一向都不太順利，而 WordPress 又笨重得要命。我當時努力寫了一些機器學習的入門文章，但沒有一篇能達到我心中對好文章的標準。總體上寫得很彆扭，也羞於見人，那麼留下來也沒意思了。最後到了 2022 年，我就不再更新那些文章了，那個部落格也隨之宣告死亡。&lt;/p&gt;
+&lt;!-- My old blog was written in WordPress and hosted on a Vultr server in Atlanta. Web access was always difficult, and WordPress was quite clunky. I tried my best to write some ML introduction articles, but none of them quite passed the tests of good writing. I felt embarrassed in my writing and could not show anyone my blog; then there was no point in writing anymore. Eventually in 2022 I ended writing these articles, and along went my dead blog. --&gt;
+
+&lt;p&gt;這幾年我也玩過不少網站相關的東西。雖然可以說一堆技術細節來讓你無聊到睡著，但就此打住好了。目前我應該會暫時離開這些玩意一陣子。&lt;/p&gt;
+&lt;!-- In the past years, I have messed around with quite a few web-based projects. I could bore you a bit with tech talk - at the moment it is safe to say I will stay away from them for a while. --&gt;
+
+&lt;p&gt;現在我只保留兩個網站。一個是你正在看的這個部落格，同時也是我在學界和業界的專業頁面；雖然說是專業頁面，但這裡的備忘錄不過是用來記生活小事罷了。另一個是我的個人實驗場 sialia.tech [個人網站] (&lt;a href=&#34;https://sialia.tech/&#34;&gt;https://sialia.tech/&lt;/a&gt;) ，想塞什麼東西就塞什麼。它相對更靈活一點，但架構上不如這個部落格穩定。&lt;/p&gt;
+&lt;!-- Now I only had two websites going. This is my blog site and my professional profile for the industry and academia, though the memos only serve the purpose of jotting down memories. The other site sialia.tech [Personal Website](https://sialia.tech/), is my personal sandbox for experimenting, developing web apps and incorporating what I want to them. It has better flexibility but is not as robust as this site. It is also way more casual in this regard. --&gt;
+
+&lt;p&gt;今天就不再講這些技術話題了。我會努力強迫自己每個月、或雙週更新一次備忘錄吧 - 看我身心狀況而定。&lt;/p&gt;
+&lt;!-- That&#39;s enough geeky talk for you today. I will try to force myself to upload memos onto this site monthly or bi-weekly, depending on my well-being. --&gt;
+</content>
+        <category term="Web" />
+        <updated>2025-02-16T04:00:00.000Z</updated>
+    </entry>
+</feed>
